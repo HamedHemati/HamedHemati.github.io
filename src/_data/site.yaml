@@ -6,6 +6,12 @@ description: >-
   Forschungszentrum Jülich. Publications, notes and updates on scientific
   machine learning and continual learning.
 
+# Used in the data for search engines.
+person:
+  jobTitle: Researcher
+  affiliation: Institute for Advanced Simulation (IAS-9), Forschungszentrum Jülich
+  topics: [Scientific machine learning, Continual learning, Adaptive learning]
+
 # Opening paragraph of the home page (Markdown allowed).
 intro: >-
   I'm a researcher and consultant at the Institute for Advanced Simulation

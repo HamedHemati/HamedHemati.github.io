@@ -1,0 +1,36 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name | safe }}
+
+> {{ site.description | safe }}
+
+{{ site.intro | safe }}
+
+## Pages
+
+- [Home]({{ site.url }}/)
+- [Research]({{ site.url }}/publications/): all publications
+- [Notes]({{ site.url }}/articles/): technical articles
+- [Updates]({{ site.url }}/updates/): talks, posters and new papers
+
+## Publications
+{% for paper in publications %}
+- [{{ paper.title | safe }}]({{ paper.url | safe }}): {{ paper.authors | join(", ") | safe }}. {{ paper.venue | safe }}, {{ paper.year }}.
+{%- endfor %}
+
+## Notes
+{% for note in collections.notes %}
+- [{{ note.data.title | safe }}]({{ site.url }}{{ note.url }}): {{ note.data.description | safe }}
+{%- endfor %}
+
+## Updates
+{% for update in updates %}
+- {{ update.date }}: {{ update.text | safe }}
+{%- endfor %}
+
+## Profiles
+{% for link in site.footerLinks %}
+- [{{ link.label }}]({{ link.url | safe }})
+{%- endfor %}

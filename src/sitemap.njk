@@ -4,7 +4,8 @@ eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{%- for entry in collections.all %}
-  <url><loc>{{ site.url }}{{ entry.url }}</loc></url>
+{%- for entry in collections.all | sort(false, true, "url") %}
+{%- set changed = entry | lastChanged %}
+  <url><loc>{{ site.url }}{{ entry.url }}</loc>{% if changed %}<lastmod>{{ changed }}</lastmod>{% endif %}</url>
 {%- endfor %}
 </urlset>
