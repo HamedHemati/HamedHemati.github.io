@@ -1,0 +1,19 @@
+<header class="masthead">
+      <div class="masthead__row">
+        {% if page.url == "/" %}<h1 class="masthead__name">{{ site.name }}</h1>{% else %}<a class="masthead__name" href="/">{{ site.name }}</a>{% endif %}
+        <div class="masthead__visual">
+          <canvas class="masthead__ks" data-ks-header role="img" aria-label="Kuramoto–Sivashinsky trajectories" aria-describedby="ks-tooltip"></canvas>
+          <div class="ks-tooltip" id="ks-tooltip" role="tooltip" aria-hidden="true" data-ks-tooltip>
+            <div class="ks-tooltip__row"><span>RMS difference</span><span class="ks-tooltip__value" data-ks-value></span></div>
+            <canvas class="ks-tooltip__plot" width="480" height="148" aria-hidden="true" data-ks-history></canvas>
+            <div class="ks-tooltip__row ks-tooltip__axis" aria-hidden="true"><span>t = 0</span><span>log scale</span><span data-ks-time></span></div>
+          </div>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Primary">
+        {% for item in site.nav %}<a href="{{ item.url }}"{% if item.id == section %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {% endfor %}<div class="nav__theme">
+          <button class="theme-btn" data-theme-toggle type="button" aria-label="Switch theme" title="Switch theme"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 2h8v2h3v3h2v6h-2v3h-3v2H6v-2H3v-3H1V7h2V4h3z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M10 3v14h4v-2h2v-3h2V8h-2V5h-2V3z" fill="currentColor"/></svg></button>
+        </div>
+      </nav>
+    </header>

@@ -1,0 +1,26 @@
+---
+layout: layouts/base.njk
+title: Research
+section: research
+bodyClass: research-page
+---
+<section class="section section--first">
+<h1 class="page-title">Research</h1>
+<div class="research-filter" data-research-filter hidden>
+  <label class="filter-label" for="paper-search"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.1"/><path d="m9.5 9.5 3.6 3.6"/></svg><span class="sr-only">Filter research by title, author, year or venue</span></label>
+  <input id="paper-search" type="search" placeholder="Filter research…" autocomplete="off" spellcheck="false" aria-controls="research-list">
+  <span class="filter-count" data-filter-count aria-live="polite"></span>
+</div>
+<ol class="index index--detailed" id="research-list">
+  {% for paper in publications %}<li class="row row--ruled" data-paper>
+    <span class="row__meta" aria-hidden="true">{{ loop.index | twoDigits }}</span>
+    <span class="row__body">
+      <a class="row__link" href="{{ paper.url }}" rel="noopener" target="_blank">{{ paper.title }}</a>
+      <span class="row__sub">{% for author in paper.authors %}{% if author == site.name %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</span>
+      <span class="row__sub row__sub--meta">{{ paper.year }} · {{ paper.venue }}</span>
+    </span>
+  </li>
+  {% endfor %}
+</ol>
+<p class="filter-empty" data-filter-empty hidden>No matching research.</p>
+</section>

@@ -1,0 +1,36 @@
+---
+layout: layouts/base.njk
+bodyClass: home-page
+---
+<div class="intro">
+<p>{{ site.intro | inlineMarkdown | safe }}</p>
+</div>
+<section class="section">
+<h2 class="label">Updates</h2>
+<ol class="index">
+  {% for update in updates | limit(site.homeUpdates) %}{% include "partials/update-row.njk" %}
+  {% endfor %}
+</ol>
+<p class="more"><a href="/updates/">All</a></p>
+</section>
+<section class="section">
+<h2 class="label">Selected research</h2>
+<ul class="index">
+  {% for paper in publications %}{% if paper.selected %}<li class="row">
+    <span class="row__meta">{{ paper.year }}</span>
+    <span class="row__body"><a class="row__link" href="{{ paper.url }}" rel="noopener" target="_blank">{{ paper.title }}</a></span>
+  </li>
+  {% endif %}{% endfor %}
+</ul>
+<p class="more"><a href="/publications/">All research ({{ publications | length }})</a></p>
+</section>
+<section class="section">
+<h2 class="label">Notes</h2>
+<ul class="index">
+  {% for note in collections.notes | limit(site.homeNotes) %}<li class="row">
+    <span class="row__meta"><time datetime="{{ note.date | isoDate }}">{{ note.date | yearMonth }}</time></span>
+    <span class="row__body"><a class="row__link" href="{{ note.url }}">{{ note.data.title }}</a></span>
+  </li>
+  {% endfor %}
+</ul>
+</section>

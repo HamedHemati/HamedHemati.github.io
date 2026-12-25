@@ -1,0 +1,16 @@
+---
+layout: layouts/base.njk
+---
+<article class="article section section--first">
+  <header class="article__header">
+    <p class="article__meta">
+      {% for note in collections.notes %}{% if note.url == page.url %}<span aria-hidden="true">{{ loop.index | twoDigits }}</span>{% endif %}{% endfor %}
+      <time datetime="{{ page.date | isoDate }}">{{ page.date | yearMonth }}</time>
+    </p>
+    <h1 class="article__title">{{ title }}</h1>
+  </header>
+  <div class="article-body">
+{{ content | safe }}
+  </div>
+  <p class="more"><a href="/articles/">Back to notes</a></p>
+</article>

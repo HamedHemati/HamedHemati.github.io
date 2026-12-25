@@ -1,0 +1,26 @@
+# Site-wide settings: used in the header, footer, home page and metadata.
+name: Hamed Hemati
+url: https://www.hemati.xyz # no trailing slash
+description: >-
+  Hamed Hemati — researcher at the Institute for Advanced Simulation (IAS-9),
+  Forschungszentrum Jülich. Publications, notes and updates on scientific
+  machine learning and continual learning.
+
+# Opening paragraph of the home page (Markdown allowed).
+intro: >-
+  I'm a researcher and consultant at the Institute for Advanced Simulation
+  (IAS-9), Forschungszentrum Jülich. Currently, I'm mainly focused on scientific
+  machine learning through the lens of adaptive learning paradigms.
+
+# How many of the latest entries the home page shows.
+homeUpdates: 4
+homeNotes: 4
+
+# Top menu. A page is highlighted when its `section` equals the `id` here.
+nav:
+  - { id: research, label: Research, url: /publications/ }
+  - { id: notes, label: Notes, url: /articles/ }
+
+footerLinks:
+  - { label: Scholar, url: "https://scholar.google.com/citations?user=IVJi7QgAAAAJ" }
+  - { label: GitHub, url: "https://github.com/HamedHemati" }

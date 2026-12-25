@@ -1,0 +1,11 @@
+---
+layout: layouts/base.njk
+title: Updates
+---
+<section class="section section--first">
+<h1 class="page-title">Updates</h1>
+<ol class="index">
+  {% for update in updates %}{% include "partials/update-row.njk" %}
+  {% endfor %}
+</ol>
+</section>

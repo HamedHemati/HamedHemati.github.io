@@ -1,0 +1,136 @@
+# Shown on /publications/ in this order (newest first).
+# Entries with "selected: true" also appear on the home page.
+
+- title: "Continual Learning for Autoregressive PDE Surrogates under Evolving Physical Regimes"
+  url: https://link.springer.com/article/10.1007/s44379-026-00085-9
+  authors:
+    - Hamed Hemati
+    - Binh Duong Nguyen
+    - Stefan Sandfeld
+  year: 2026
+  venue: "Machine Learning for Computational Science and Engineering"
+  selected: true
+
+- title: "Continual Learning in the Presence of Repetition"
+  url: https://arxiv.org/abs/2405.04101
+  authors:
+    - Hamed Hemati
+    - Lorenzo Pellegrini
+    - Xiaotian Duan
+    - Zixuan Zhao
+    - Fangfang Xia
+    - Marc Masana
+    - Benedikt Tscheschner
+    - Eduardo Veas
+    - Yuxiang Zheng
+    - Shiji Zhao
+    - Shao-Yuan Li
+    - Sheng-Jun Huang
+    - Vincenzo Lomonaco
+    - Gido M Ven
+  year: 2025
+  venue: "Neural Networks"
+  selected: true
+
+- title: "Sample Weight Estimation Using Meta-Updates for Online Continual Learning"
+  url: https://arxiv.org/abs/2401.15973
+  authors:
+    - Hamed Hemati
+    - Damian Borth
+  year: 2024
+  venue: "Preprint"
+
+- title: "A Comprehensive Empirical Evaluation on Online Continual Learning"
+  url: https://arxiv.org/abs/2308.10328
+  authors:
+    - Albin Soutif–Cormerais
+    - Antonio Carta
+    - Andrea Cossu
+    - Julio Hurtado
+    - Hamed Hemati
+    - Vincenzo Lomonaco
+    - Joost Van Weijer
+  year: 2023
+  venue: "ICCV Workshop on Visual Continual Learning"
+
+- title: "Avalanche: A PyTorch Library for Deep Continual Learning"
+  url: https://arxiv.org/abs/2302.01766
+  authors:
+    - Antonio Carta
+    - Lorenzo Pellegrini
+    - Andrea Cossu
+    - Hamed Hemati
+    - Vincenzo Lomonaco
+  year: 2023
+  venue: "Journal of Machine Learning Research"
+  selected: true
+
+- title: "Partial Hypernetworks for Continual Learning"
+  url: https://arxiv.org/abs/2306.10724
+  authors:
+    - Hamed Hemati
+    - Vincenzo Lomonaco
+    - Davide Bacciu
+    - Damian Borth
+  year: 2023
+  venue: "Conference on Lifelong Learning Agents"
+  selected: true
+
+- title: "Class-Incremental Learning with Repetition"
+  url: https://arxiv.org/abs/2301.11396
+  authors:
+    - Hamed Hemati
+    - Andrea Cossu
+    - Antonio Carta
+    - Julio Hurtado
+    - Lorenzo Pellegrini
+    - Davide Bacciu
+    - Vincenzo Lomonaco
+    - Damian Borth
+  year: 2023
+  venue: "Conference on Lifelong Learning Agents"
+
+- title: "Federated Continual Learning to Detect Accounting Anomalies in Financial Auditing"
+  url: https://arxiv.org/abs/2210.15051
+  authors:
+    - Marco Schreyer
+    - Hamed Hemati
+    - Damian Borth
+    - Miklos A. Vasarhelyi
+  year: 2022
+  venue: "Preprint"
+
+- title: "Generative Data Augmentation Guided by Triplet Loss for Speech Emotion Recognition"
+  url: https://arxiv.org/abs/2208.04994
+  authors:
+    - Shijun Wang
+    - Hamed Hemati
+    - Jón Guðnason
+    - Damian Borth
+  year: 2022
+  venue: "INTERSPEECH"
+
+- title: "Continual Learning for Unsupervised Anomaly Detection in Continuous Auditing of Financial Accounting Data"
+  url: https://arxiv.org/abs/2112.13215
+  authors:
+    - Hamed Hemati
+    - Marco Schreyer
+    - Damian Borth
+  year: 2022
+  venue: "AAAI Workshop on AI in Financial Services"
+
+- title: "Continual Speaker Adaptation for Text-to-Speech Synthesis"
+  url: https://arxiv.org/abs/2103.14512
+  authors:
+    - Hamed Hemati
+    - Damian Borth
+  year: 2021
+  venue: "Preprint"
+
+- title: "Using IPA-Based Tacotron for Data Efficient Cross-Lingual Speaker Adaptation and Pronunciation Enhancement"
+  url: https://arxiv.org/abs/2011.06392
+  authors:
+    - Hamed Hemati
+    - Damian Borth
+  year: 2020
+  venue: "Preprint"

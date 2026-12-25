@@ -1,0 +1,4 @@
+<li class="row">
+    <span class="row__meta"><time datetime="{{ update.date }}">{{ update.date | yearMonth }}</time></span>
+    <span class="row__body">{{ update.text | inlineMarkdown | safe }}</span>
+  </li>

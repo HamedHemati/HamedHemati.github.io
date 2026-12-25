@@ -1,0 +1,19 @@
+---
+layout: layouts/base.njk
+title: Notes
+section: notes
+---
+<section class="section section--first">
+<h1 class="page-title">Notes</h1>
+<ol class="index index--detailed">
+  {% for note in collections.notes %}<li class="row row--ruled">
+    <span class="row__meta" aria-hidden="true">{{ loop.index | twoDigits }}</span>
+    <span class="row__body">
+      <a class="row__link" href="{{ note.url }}">{{ note.data.title }}</a>
+      <span class="row__sub">{{ note.data.description }}</span>
+      <time class="row__sub row__sub--meta" datetime="{{ note.date | isoDate }}">{{ note.date | yearMonth }}</time>
+    </span>
+  </li>
+  {% endfor %}
+</ol>
+</section>
